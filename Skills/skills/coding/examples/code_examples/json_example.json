@@ -1,0 +1,17 @@
+{
+  "description": "A self-contained sample reading list using synthetic data.",
+  "schema_version": 1,
+  "books": [
+    {
+      "title": "The Secret Garden",
+      "pages": 256,
+      "finished": true
+    },
+    {
+      "title": "A Short History",
+      "pages": 180,
+      "finished": false
+    }
+  ],
+  "notes": "JSON does not support comments; descriptive field names explain the data."
+}
